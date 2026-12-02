@@ -14,7 +14,7 @@ const authSlice = createSlice({
     setLoading: (state, action) => {
       state.loading = action.payload;
     },
-    sError: (state, action) => {
+    setError: (state, action) => {
       state.error = action.payload;
     },
   },

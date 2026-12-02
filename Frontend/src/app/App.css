@@ -1,1 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300..700&display=swap");
 @import "tailwindcss";
+
+/* Design tokens from the Stitch "Obsidian Reserve" design system */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-canvas: #0b0b0c;
+  --color-panel: #121214;
+  --color-field: #1c1b1c;
+  --color-field-focus: #2a2a2b;
+  --color-line: #27272a;
+  --color-ink: #e5e2e3;
+  --color-muted: #a1a1aa;
+  --color-subtle: #71717a;
+  --color-gold: #e8b931;
+  --color-gold-soft: #ffd66f;
+  --color-danger: #e54d2e;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans antialiased;
+}

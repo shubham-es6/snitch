@@ -1,5 +1,8 @@
 import axios from "axios";
 
+// Full-page redirect (not XHR) to the backend Passport route.
+export const GOOGLE_AUTH_URL = "/api/auth/google";
+
 const authApiInstance = axios.create({
   baseURL: "/api/auth",
   withCredentials: true,

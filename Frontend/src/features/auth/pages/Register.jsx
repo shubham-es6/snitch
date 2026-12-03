@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { useAuth } from "../hook/useAuth";
 import AuthLayout from "../components/AuthLayout";
+import GoogleAuth from "../components/GoogleAuth";
 import {
   Field,
   FormError,
@@ -58,6 +59,8 @@ const Register = () => {
       title="Create your account"
       subtitle="Start shopping the latest drops in seconds."
     >
+      <GoogleAuth />
+
       <form onSubmit={onSubmit} className="space-y-6">
         <Field id="fullname" label="Full name">
           <input

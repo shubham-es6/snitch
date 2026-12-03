@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { useAuth } from "../hook/useAuth";
 import AuthLayout from "../components/AuthLayout";
+import GoogleAuth from "../components/GoogleAuth";
 import {
   Field,
   FormError,
@@ -47,6 +48,8 @@ const Login = () => {
       title="Sign in"
       subtitle="Good to see you again."
     >
+      <GoogleAuth />
+
       <form onSubmit={onSubmit} className="space-y-6">
         <Field id="email" label="Email address">
           <input
